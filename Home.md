@@ -12,21 +12,20 @@
 ---
 ## Contenido
 
-1. [[Descripción del proyecto](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#1-descripci%C3%B3n-del-proyecto)](#1-descripción-del-proyecto)
-2. [[Objetivos y requisitos](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#2-objetivos-y-requisitos)](#2-objetivos-y-requisitos)
-3. [[Restricciones de diseño](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#3-restricciones-de-dise%C3%B1o)](#3-restricciones-de-diseño)
-4. [[Diseño de la solución](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#4-dise%C3%B1o-de-la-soluci%C3%B3n)](#4-diseño-de-la-solución)
-5. [[Arquitectura del sistema](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#5-arquitectura-del-sistema)](#5-arquitectura-del-sistema)
-6. [[Diseño del activo físico](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#6-dise%C3%B1o-del-activo-f%C3%ADsico)](#6-diseño-del-activo-físico)
-7. [[Diseño del activo virtual: HMI en CODESYS](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#7-dise%C3%B1o-del-activo-virtual-hmi-en-codesys)](#7-diseño-del-activo-virtual-hmi-en-codesys)
-8. [[Comunicación Modbus TCP](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#8-comunicaci%C3%B3n-modbus-tcp)](#8-comunicación-modbus-tcp)
-9. [[Integración con Ubidots mediante MQTT](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#9-integraci%C3%B3n-con-ubidots-mediante-mqtt)](#9-integración-con-ubidots-mediante-mqtt)
-10. [[Implementación del sistema](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#10-implementaci%C3%B3n-del-sistema)](#10-implementación-del-sistema)
-11. [[Pruebas y validación](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#11-pruebas-y-validaci%C3%B3n)](#11-pruebas-y-validación)
-12. [[Limitaciones y mejoras](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#12-limitaciones-y-mejoras)](#12-limitaciones-y-mejoras)
-13. [[Uso de inteligencia artificial](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#13-uso-de-inteligencia-artificial)](#13-uso-de-inteligencia-artificial)
-14. [[Conclusiones](https://chatgpt.com/c/6ae8d4eb-a3fc-83e8-9ed9-8c26cdfd87cc#14-conclusiones)](#14-conclusiones)
-
+1. [Descripción del proyecto](#1-descripción-del-proyecto)
+2. [Objetivos y requisitos](#2-objetivos-y-requisitos)
+3. [Restricciones de diseño](#3-restricciones-de-diseño)
+4. [Diseño de la solución](#4-diseño-de-la-solución)
+5. [Arquitectura del sistema](#5-arquitectura-del-sistema)
+6. [Diseño del activo físico](#6-diseño-del-activo-físico)
+7. [Diseño del activo virtual: HMI en CODESYS](#7-diseño-del-activo-virtual-hmi-en-codesys)
+8. [Comunicación Modbus TCP](#8-comunicación-modbus-tcp)
+9. [Integración con Ubidots mediante MQTT](#9-integración-con-ubidots-mediante-mqtt)
+10. [Implementación del sistema](#10-implementación-del-sistema)
+11. [Pruebas y validación](#11-pruebas-y-validación)
+12. [Limitaciones y mejoras](#12-limitaciones-y-mejoras)
+13. [Uso de inteligencia artificial](#13-uso-de-inteligencia-artificial)
+14. [Conclusiones](#14-conclusiones)
 ---
 
 ## 1. Descripción del proyecto
